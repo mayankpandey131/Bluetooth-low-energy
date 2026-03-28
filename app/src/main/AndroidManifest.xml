@@ -1,0 +1,40 @@
+<!--  Location: FindWave/app/src/main/AndroidManifest.xml  -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--  ===== BLE PERMISSIONS =====  -->
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH" android:maxSdkVersion="30"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" android:maxSdkVersion="30"/>
+    <!--  ===== LOCATION PERMISSIONS (needed for GPS + BLE on Android ≤11) =====  -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <!--  ===== INTERNET (Blockchain + Maps tiles) =====  -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+    <application android:allowBackup="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name" android:roundIcon="@mipmap/ic_launcher_round" android:supportsRtl="true" android:theme="@style/Theme.FindWave" android:usesCleartextTraffic="true">
+        <!--
+                    ══════════════════════════════════════════════════════════════
+                    IMPORTANT: Replace YOUR_GOOGLE_MAPS_API_KEY_HERE with your
+                    actual key from https://console.cloud.google.com/
+                    Steps:
+                      1. Go to console.cloud.google.com
+                      2. Create project → Enable "Maps SDK for Android"
+                      3. Credentials → Create API Key → Copy it here
+                    ══════════════════════════════════════════════════════════════
+                 -->
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="AIzaSyAOVYRIgupAurZup5y1PRh8Ismb1A3lLao"/>
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:name=".LostPhoneActivity" android:exported="false"/>
+        <activity android:name=".DetectorActivity" android:exported="false"/>
+        <activity android:name=".BlockchainActivity" android:exported="false"/>
+        <activity android:name=".MapActivity" android:exported="false"/>
+        <service android:name=".BleService" android:enabled="true" android:exported="false"/>
+    </application>
+</manifest>

@@ -1,0 +1,19 @@
+<!--  Location: app/src/main/res/layout/activity_main.xml  -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp" android:gravity="center" android:background="#080C12">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📡 FindWave" android:textSize="32sp" android:textStyle="bold" android:textColor="#00E5FF" android:layout_marginBottom="4dp"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="BLE Lost Phone Detector" android:textSize="13sp" android:textColor="#5A7090" android:layout_marginBottom="32dp" android:fontFamily="monospace"/>
+    <!--  Device ID card  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#0D1420" android:padding="16dp" android:orientation="vertical" android:layout_marginBottom="32dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="YOUR DEVICE ID" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1"/>
+        <TextView android:id="@+id/tvDeviceId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Device ID: ------" android:textSize="18sp" android:textStyle="bold" android:textColor="#00E5FF" android:fontFamily="monospace" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+    <!--  Lost Phone Button  -->
+    <Button android:id="@+id/btnLostPhone" android:layout_width="match_parent" android:layout_height="64dp" android:text="🚨 My Phone is Lost" android:textSize="16sp" android:textStyle="bold" android:textColor="#000000" android:backgroundTint="#FF6B35" android:layout_marginBottom="12dp"/>
+    <!--  Detector Button  -->
+    <Button android:id="@+id/btnDetect" android:layout_width="match_parent" android:layout_height="64dp" android:text="🔍 Help Find a Phone" android:textSize="16sp" android:textStyle="bold" android:textColor="#000000" android:backgroundTint="#00E5FF" android:layout_marginBottom="12dp"/>
+    <!--  Map Button  -->
+    <Button android:id="@+id/btnMap" android:layout_width="match_parent" android:layout_height="56dp" android:text="🗺 View Detection Map" android:textSize="14sp" android:textStyle="bold" android:textColor="#000000" android:backgroundTint="#00FF88" android:layout_marginBottom="12dp"/>
+    <!--  Blockchain Button  -->
+    <Button android:id="@+id/btnBlockchain" android:layout_width="match_parent" android:layout_height="56dp" android:text="⛓ Blockchain Log" android:textSize="14sp" android:textColor="#7B61FF" android:backgroundTint="#111A2E"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Offline · Peer-to-Peer · BLE" android:textSize="11sp" android:textColor="#5A7090" android:fontFamily="monospace" android:layout_marginTop="32dp"/>
+</LinearLayout>

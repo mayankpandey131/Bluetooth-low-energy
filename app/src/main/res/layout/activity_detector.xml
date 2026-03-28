@@ -1,0 +1,37 @@
+<!--  Location: app/src/main/res/layout/activity_detector.xml  -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#080C12">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <!--  Title  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔍 Detector Mode" android:textSize="26sp" android:textStyle="bold" android:textColor="#00E5FF" android:layout_marginBottom="4dp"/>
+        <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⚫ Press Scan to begin" android:textSize="13sp" android:textColor="#5A7090" android:fontFamily="monospace" android:layout_marginBottom="16dp"/>
+        <!--  Scan + Stop buttons  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="10dp">
+            <Button android:id="@+id/btnScan" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="⟳ Start Scan" android:textStyle="bold" android:textColor="#000" android:backgroundTint="#00E5FF" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnStopScan" android:layout_width="0dp" android:layout_height="50dp" android:layout_weight="1" android:text="■ Stop" android:textStyle="bold" android:textColor="#E8F0FE" android:backgroundTint="#1E2D4A"/>
+        </LinearLayout>
+        <!--  Map button  -->
+        <Button android:id="@+id/btnMap" android:layout_width="match_parent" android:layout_height="48dp" android:text="🗺 View Detection Map" android:textSize="14sp" android:textStyle="bold" android:textColor="#000" android:backgroundTint="#FF6B35" android:layout_marginBottom="16dp"/>
+        <!--  Signal Card  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#0D1420" android:padding="16dp" android:orientation="vertical" android:layout_marginBottom="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="STRONGEST SIGNAL" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1" android:layout_marginBottom="10dp"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="RSSI" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace"/>
+                    <TextView android:id="@+id/tvRssi" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- dBm" android:textSize="24sp" android:textStyle="bold" android:textColor="#00E5FF" android:fontFamily="monospace"/>
+                    <TextView android:id="@+id/tvSignalLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Waiting..." android:textSize="11sp" android:textColor="#5A7090"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DISTANCE" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace"/>
+                    <TextView android:id="@+id/tvDistance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- m" android:textSize="24sp" android:textStyle="bold" android:textColor="#00FF88" android:fontFamily="monospace"/>
+                    <TextView android:id="@+id/tvDistanceLabel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Waiting..." android:textSize="11sp" android:textColor="#5A7090"/>
+                </LinearLayout>
+            </LinearLayout>
+            <ProgressBar android:id="@+id/pbSignal" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="10dp" android:max="100" android:progress="0" android:progressTint="#00E5FF" android:layout_marginBottom="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DIRECTION HINT" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1"/>
+            <TextView android:id="@+id/tvDirection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Sweep device to detect direction" android:textSize="14sp" android:textColor="#E8F0FE" android:layout_marginTop="2dp"/>
+        </LinearLayout>
+        <!--  Detected Devices header  -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="DETECTED DEVICES" android:textSize="11sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1" android:layout_marginBottom="8dp"/>
+        <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvDetections" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false"/>
+    </LinearLayout>
+</ScrollView>

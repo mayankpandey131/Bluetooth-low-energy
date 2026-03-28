@@ -1,0 +1,27 @@
+<!--  Location: app/src/main/res/layout/item_detection.xml  -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8dp" android:layout_marginStart="0dp" android:layout_marginEnd="0dp" android:background="#0D1420" android:padding="14dp" android:orientation="vertical">
+    <!--  Badge: FINDWAVE DEVICE or OTHER BLE  -->
+    <TextView android:id="@+id/tvBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OTHER BLE" android:textSize="10sp" android:textStyle="bold" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.08" android:layout_marginBottom="6dp"/>
+    <!--  Device ID + Time  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/tvDeviceId" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="📱 ID: ------" android:textSize="16sp" android:textStyle="bold" android:textColor="#E8F0FE" android:fontFamily="monospace"/>
+        <TextView android:id="@+id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--:--:--" android:textSize="11sp" android:textColor="#5A7090" android:fontFamily="monospace"/>
+    </LinearLayout>
+    <!--  RSSI + Distance  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="8dp">
+        <TextView android:id="@+id/tvRssi" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="RSSI: -- dBm" android:textSize="13sp" android:textColor="#00E5FF" android:fontFamily="monospace"/>
+        <TextView android:id="@+id/tvDistance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-- m" android:textSize="13sp" android:textColor="#00FF88" android:fontFamily="monospace"/>
+    </LinearLayout>
+    <!--  Signal bar  -->
+    <ProgressBar android:id="@+id/pbSignal" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="6dp" android:max="100" android:progress="0" android:progressTint="#00E5FF" android:layout_marginBottom="6dp"/>
+    <!--  Signal strength label  -->
+    <TextView android:id="@+id/tvSignal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Signal: --" android:textSize="11sp" android:textColor="#5A7090" android:layout_marginBottom="4dp"/>
+    <!--  Direction hint  -->
+    <TextView android:id="@+id/tvDirection" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Scanning..." android:textSize="12sp" android:textColor="#FFD700" android:layout_marginBottom="8dp"/>
+    <!--  Blockchain status  -->
+    <TextView android:id="@+id/tvChainStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" android:textSize="11sp" android:textColor="#7B61FF" android:fontFamily="monospace" android:visibility="gone" android:layout_marginBottom="8dp"/>
+    <!--  Divider  -->
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#1E2D4A" android:layout_marginBottom="8dp"/>
+    <!--  Log button  -->
+    <Button android:id="@+id/btnLog" android:layout_width="match_parent" android:layout_height="40dp" android:text="Log to Chain" android:textSize="13sp" android:textColor="#7B61FF" android:backgroundTint="#111A2E"/>
+</LinearLayout>

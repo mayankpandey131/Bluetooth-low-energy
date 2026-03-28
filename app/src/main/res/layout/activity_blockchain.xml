@@ -1,0 +1,29 @@
+<!--  Location: app/src/main/res/layout/activity_blockchain.xml  -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#080C12">
+    <!--  Header card  -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#0D1420" android:padding="20dp" android:orientation="vertical">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⛓ Blockchain Log" android:textSize="24sp" android:textStyle="bold" android:textColor="#7B61FF" android:layout_marginBottom="12dp"/>
+        <!--  Network status row  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NETWORK" android:textSize="9sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1"/>
+                <TextView android:id="@+id/tvNetworkStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔄 Connecting..." android:textSize="14sp" android:textColor="#E8F0FE" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LATEST BLOCK" android:textSize="9sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1"/>
+                <TextView android:id="@+id/tvBlockNumber" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" android:textSize="22sp" android:textStyle="bold" android:textColor="#7B61FF" android:fontFamily="monospace" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </LinearLayout>
+        <!--  Buttons row  -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btnRefresh" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="⟳ Refresh" android:textStyle="bold" android:textColor="#000" android:backgroundTint="#7B61FF" android:layout_marginEnd="8dp"/>
+            <Button android:id="@+id/btnOpenExplorer" android:layout_width="0dp" android:layout_height="44dp" android:layout_weight="1" android:text="🌐 OKLink Explorer" android:textSize="12sp" android:textColor="#7B61FF" android:backgroundTint="#111A2E"/>
+        </LinearLayout>
+    </LinearLayout>
+    <!--  Instructions box  -->
+    <TextView android:id="@+id/tvInstructions" android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="16dp" android:text="" android:textSize="12sp" android:textColor="#5A7090" android:fontFamily="monospace" android:background="#0A0F18" android:lineSpacingMultiplier="1.4"/>
+    <!--  Divider  -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LOGGED DETECTIONS" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1" android:padding="16dp"/>
+    <!--  Chain log list  -->
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvChainLog" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

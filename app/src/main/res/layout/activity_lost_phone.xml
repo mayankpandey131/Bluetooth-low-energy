@@ -1,0 +1,18 @@
+<!--  Location: app/src/main/res/layout/activity_lost_phone.xml  -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="24dp" android:gravity="center" android:background="#080C12">
+    <!--  Header  -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚨 Lost Phone Mode" android:textSize="26sp" android:textStyle="bold" android:textColor="#FF6B35" android:layout_marginBottom="8dp"/>
+    <TextView android:id="@+id/tvInstruction" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Broadcasting BLE beacon..." android:textSize="14sp" android:textColor="#5A7090" android:gravity="center" android:layout_marginBottom="32dp"/>
+    <!--  Status Card  -->
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="20dp" app:cardBackgroundColor="#0D1420" app:cardCornerRadius="16dp" app:cardElevation="0dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="20dp" android:orientation="vertical" android:gravity="center">
+            <TextView android:id="@+id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="⏳ Starting..." android:textSize="16sp" android:textStyle="bold" android:textColor="#E8F0FE" android:layout_marginBottom="12dp"/>
+            <TextView android:id="@+id/tvDeviceId" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Broadcasting as: ------" android:textSize="20sp" android:textStyle="bold" android:textColor="#00E5FF" android:fontFamily="monospace" android:layout_marginBottom="8dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TIME BROADCASTING" android:textSize="10sp" android:textColor="#5A7090" android:fontFamily="monospace" android:letterSpacing="0.1" android:layout_marginTop="8dp"/>
+            <TextView android:id="@+id/tvTimer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:textSize="40sp" android:textStyle="bold" android:textColor="#FF6B35" android:fontFamily="monospace"/>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <!--  Toggle Button  -->
+    <Button android:id="@+id/btnToggle" android:layout_width="match_parent" android:layout_height="60dp" android:text="Stop Broadcasting" android:textSize="16sp" android:textStyle="bold" android:textColor="#000000" android:backgroundTint="#FF6B35"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Keep this screen open to broadcast" android:textSize="12sp" android:textColor="#5A7090" android:layout_marginTop="16dp"/>
+</LinearLayout>

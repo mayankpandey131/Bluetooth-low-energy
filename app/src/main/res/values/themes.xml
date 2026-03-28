@@ -1,0 +1,17 @@
+<!--  Location: app/src/main/res/values/themes.xml  -->
+<resources>
+    <!--  Base application theme  -->
+    <style name="Theme.FindWave" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#00E5FF</item>
+        <item name="colorPrimaryVariant">#0097A7</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">#7B61FF</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:colorBackground">#080C12</item>
+        <item name="android:statusBarColor">#080C12</item>
+        <item name="android:navigationBarColor">#080C12</item>
+        <!--  Hide action bar (we use full-screen layouts)  -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>
